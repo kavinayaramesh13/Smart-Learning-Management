@@ -1,0 +1,11 @@
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+.git/
+.github/
+.env
+.vscode/
+.idea/
+.DS_Store
